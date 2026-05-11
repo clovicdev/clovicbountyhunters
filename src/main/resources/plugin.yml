@@ -1,0 +1,31 @@
+name: ClovicBountyHunter
+version: ${project.version}
+main: me.clovic.bountyhunter.ClovicBountyHunter
+api-version: "1.20"
+author: Clovic
+depend:
+  - Vault
+softdepend:
+  - PlaceholderAPI
+  - WorldGuard
+  - WorldEdit
+  - Lands
+  - SuperiorSkyblock2
+  - Factions
+  - FactionsUUID
+commands:
+  bounty:
+    description: Manage and browse active bounties.
+    usage: /bounty
+    aliases:
+      - bounties
+permissions:
+  clovic.use:
+    description: Allows players to set bounties and open the bounty board.
+    default: true
+  clovic.poster:
+    description: Allows players to generate wanted poster maps.
+    default: true
+  clovic.admin:
+    description: Allows administrative bounty management.
+    default: op
